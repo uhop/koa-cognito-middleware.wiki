@@ -1,4 +1,4 @@
 Nuggets of knowledge:
 
-* Usage scenarios.
-* How to use it in AWS Lambda.
+* [Usage scenarios](Usage-senarios).
+* Using in AWS Lambda.
